@@ -1138,7 +1138,7 @@ const MENUS_MUSULMAN = {
     "2026-12-14": { primeiro: "Pasta integral con pisto", segundo: "Pavo guisado con verduras", sobremesa: "Froita" },
     "2026-12-15": { primeiro: "Arroz tres delicias", segundo: "Peixe ao forno con cenorias", sobremesa: "Froita" },
     "2026-12-16": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
-    "2026-12-17": { primeiro: "Crema de verduras de inverno segundo tolerancia", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur sen lactosa ou froita""Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-17": { primeiro: "Crema de verduras de inverno segundo tolerancia", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur  ou froita" },
     "2026-12-18": { primeiro: "Coliflor con bechamel", segundo: "Potaxe de lentellas con verduras", sobremesa: "Froita" },
 
     // SEMANA DE 21/12/2026 -menú 2
