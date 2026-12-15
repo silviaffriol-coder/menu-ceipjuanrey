@@ -115,8 +115,8 @@ const MENUS_BASAL = {
     // SEMANA DE 14/12/2026 -menú 1
     "2026-12-14": { primeiro: "Pasta integral con pisto", segundo: "Pavo guisado con verduras", sobremesa: "Froita" },
     "2026-12-15": { primeiro: "Arroz tres delicias", segundo: "Peixe ao forno con cenorias", sobremesa: "Froita" },
-    "2026-12-16": { primeiro: "Crema de verduras de inverno", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur ou froita" },
-    "2026-12-17": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-16": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-17": { primeiro: "Crema de verduras de inverno", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur ou froita" },
     "2026-12-18": { primeiro: "Coliflor con bechamel", segundo: "Potaxe de lentellas con verduras", sobremesa: "Froita" },
 
     // SEMANA DE 21/12/2026 -menú 2
@@ -450,8 +450,8 @@ const MENUS_SEN_LACTOSA = {
 
     "2026-12-14": { primeiro: "Pasta con pisto", segundo: "Pavo guisado con verduras segundo tolerancia", sobremesa: "Froita" },
     "2026-12-15": { primeiro: "Arroz tres delicias", segundo: "Peixe ao forno con cenorias", sobremesa: "Froita" },
-    "2026-12-16": { primeiro: "Crema de verduras de inverno segundo tolerancia", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur sen lactosa ou froita" },
-    "2026-12-17": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-16": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-17": { primeiro: "Crema de verduras de inverno segundo tolerancia", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur sen lactosa ou froita" },
     "2026-12-18": { primeiro: "Coliflor con bechamel sen lactosa", segundo: "Potaxe de lentellas con verduras", sobremesa: "Froita" },
 
     // SEMANA DE 21/12/2026
@@ -793,8 +793,8 @@ const MENUS_SEN_GLUTE = {
     // SEMANA 3 — 14 ao 18 de decembro
     "2026-12-14": { primeiro: "Pasta sen glute con pisto", segundo: "Pavo guisado con verduras", sobremesa: "Froita" },
     "2026-12-15": { primeiro: "Arroz tres delicias", segundo: "Peixe ao forno con cenorias", sobremesa: "Froita" },
-    "2026-12-16": { primeiro: "Crema de verduras de inverno", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur ou froita" },
-    "2026-12-17": { primeiro: "Sopa xuliana sen glute", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-16": { primeiro: "Sopa xuliana sen glute", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-17": { primeiro: "Crema de verduras de inverno", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur ou froita" },
     "2026-12-18": { primeiro: "Coliflor con bechamel sen glute", segundo: "Potaxe de fabas con verduras", sobremesa: "Froita" },
    
  // SEMANA DE 21/12/2026
@@ -1137,8 +1137,8 @@ const MENUS_MUSULMAN = {
     // SEMANA DE 14/12/2026 -menú 1
     "2026-12-14": { primeiro: "Pasta integral con pisto", segundo: "Pavo guisado con verduras", sobremesa: "Froita" },
     "2026-12-15": { primeiro: "Arroz tres delicias", segundo: "Peixe ao forno con cenorias", sobremesa: "Froita" },
-    "2026-12-16": { primeiro: "Crema de verduras de inverno", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur ou froita" },
-    "2026-12-17": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-16": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-17": { primeiro: "Crema de verduras de inverno segundo tolerancia", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur sen lactosa ou froita""Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
     "2026-12-18": { primeiro: "Coliflor con bechamel", segundo: "Potaxe de lentellas con verduras", sobremesa: "Froita" },
 
     // SEMANA DE 21/12/2026 -menú 2
@@ -1467,8 +1467,8 @@ const MENUS_SEN_MARISCO = {
     // SEMANA DE 14/12/2026 -menú 1
     "2026-12-14": { primeiro: "Pasta integral con pisto", segundo: "Pavo guisado con verduras", sobremesa: "Froita" },
     "2026-12-15": { primeiro: "Arroz tres delicias", segundo: "Peixe ao forno con cenorias", sobremesa: "Froita" },
-    "2026-12-16": { primeiro: "Crema de verduras de inverno", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur ou froita" },
-    "2026-12-17": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-16": { primeiro: "Sopa xuliana", segundo: "Guiso de luras con patacas e ensalada con olivas", sobremesa: "Froita" },
+    "2026-12-17": { primeiro: "Crema de verduras de inverno", segundo: "Tortilla de pataca con ensalada de leituga e millo", sobremesa: "Iogur ou froita" },
     "2026-12-18": { primeiro: "Coliflor con bechamel", segundo: "Potaxe de lentellas con verduras", sobremesa: "Froita" },
 
     // SEMANA DE 21/12/2026 -menú 2
